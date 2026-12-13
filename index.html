@@ -1,0 +1,65 @@
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار المعلومات</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="toast" id="toast"></div>
+    <main class="quiz">
+
+        <!-- ========== شاشة البداية ========== -->
+        <section id="startScreen" class="screen">
+            <h1 class="start__title">اختبر معلوماتك</h1>
+            <p class="start__text">أسئلة سريعة، جاوب على كل سؤال واكتشف نتيجتك بالنهاية.</p>
+            <button type="button" id="startBtn" class="btn btn--primary">ابدأ الاختبار</button>
+        </section>
+
+        <!-- ========== شاشة الأسئلة ========== -->
+        <section id="quizScreen" class="screen hidden">
+
+            <header class="quiz__top">
+                <span class="counter">السؤال <span id="currentNumber">1</span> من <span
+                        id="totalQuestions">5</span></span>
+                <span class="score">النقاط: <span id="liveScore">0</span></span>
+            </header>
+            <div class="time" id="Time">15</div>
+            <div class="progress" role="progressbar" aria-label="تقدم الاختبار">
+                <div id="progressBar" class="progress__bar"></div>
+            </div>
+
+            <h2 id="questionText" class="question">نص السؤال بيظهر هون؟</h2>
+
+            <ul id="optionsList" class="options">
+                <li><button type="button" class="option" id="optionone">الخيار الأول</button></li>
+                <li><button type="button" class="option correct" id="optiontow">الخيار الثاني</button></li>
+                <li><button type="button" class="option wrong" id="optionthree">الخيار الثالث</button></li>
+                <li><button type="button" class="option" id="optionfour">الخيار الرابع</button></li>
+            </ul>
+
+            <p id="feedback" class="feedback hidden"></p>
+
+            <button type="button" id="nextBtn" class="btn btn--primary" disabled>السؤال التالي</button>
+
+        </section>
+
+        <!-- ========== شاشة النتيجة ========== -->
+        <section id="resultScreen" class="screen hidden">
+            <p class="result__label">نتيجتك</p>
+            <p class="result__score"><span id="finalScore">0</span> / <span id="finalTotal">5</span></p>
+            <p id="resultMessage" class="result__message">رسالة حسب النتيجة</p>
+            <button type="button" id="restartBtn" class="btn btn--primary">أعد الاختبار</button>
+        </section>
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
