@@ -15,7 +15,6 @@
     --font: "Cairo", sans-serif;
 }
 
-
 /* ========== إعادة ضبط ========== */
 *,
 *::before,
@@ -234,12 +233,11 @@ body {
     position: absolute;
     font-size: 30px;
     margin-top: -1%;
-    width: 15%;
+    width: 13%;
     height: 15%;
     color: white;
     background: rgb(214, 69, 69);
     padding-top: 2%;
-    text-align: center;
     border: 2px solid rgb(214, 69, 69);
     border-radius: 50%;
     display: none;
@@ -248,7 +246,7 @@ body {
 }
 
 /* ========== شاشات صغيرة ========== */
-@media (max-width: 360px) {
+@media (max-width: 660px) {
     .quiz {
         padding: 22px 16px;
     }
