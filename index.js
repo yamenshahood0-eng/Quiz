@@ -220,26 +220,6 @@ startBtn.addEventListener("click", () => {
     optionthree.textContent = question[0].option[2];
     optionfour.textContent = question[0].option[3];
 
-
-    for (let i = 1; i <= 15; i++) {
-        setTimeout(() => {
-            counttime = 15 - i;
-            time--;
-            Time.textContent = time;
-
-            if (counttime == 0) {
-                finalScore.textContent = score;
-                resultmessage();
-                resultScreen.classList.remove("hidden");
-                quizScreen.classList.add("hidden");
-            }
-        }, i * 1000)
-
-    }
-
-
-
-
 })
 restartBtn.addEventListener("click", () => {
     nextBtn.textContent = "السؤال التالي";
@@ -251,7 +231,6 @@ restartBtn.addEventListener("click", () => {
     rest();
     Score.textContent = "0";
     progressBar.style.width = "20%";
-    time = 15;
-    Time.textContent = 15;
+
 
 })
